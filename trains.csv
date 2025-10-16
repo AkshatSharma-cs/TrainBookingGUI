@@ -1,0 +1,9 @@
+id,train_number,train_name,source_station,destination_station,departure_time,arrival_time,total_seats,available_seats,fare_per_seat
+1,12001,Shatabdi Express,Chennai,Bengaluru,06:00,10:30,300,280,850
+2,12623,Tamil Nadu Exp,Chennai,New Delhi,22:00,07:05 (+1),500,460,2150
+3,12640,Brindavan Exp,Bengaluru,Chennai,15:10,20:15,400,390,600
+4,12711,Pinakini Exp,Chennai,Vijayawada,07:35,14:45,450,420,750
+5,12636,Vaigai Exp,Madurai,Chennai,07:00,14:25,350,310,720
+6,12668,Chennai Exp,Coimbatore,Chennai,06:10,13:40,400,350,680
+7,12864,Howrah Exp,Chennai,Kolkata,16:10,22:30 (+1),500,480,1980
+8,12509,Guwahati Exp,Bengaluru,Guwahati,23:45,06:15 (+2),600,570,2450
